@@ -44,6 +44,7 @@ While conducting these tests, the organization publishes foundational research o
 ## The Orchestrator & Autonomous Workforces
 
 - [k8](https://github.com/unsigned-gg/k8) — Kubernetes agent orchestrator, workload controller, and native CLI tooling for autonomous agent fleets.
+- [ProPR](https://github.com/integry/propr) — Self-hosted orchestration that assigns separate Docker containers and Git worktrees to parallel coding-agent tasks and delivers reviewable pull requests from labeled GitHub issues.
 - [gs](https://github.com/unsigned-gg/gs) — Godseat control surface: operator cluster surface governing perception before action and policy gate tiers.
 - [dgr](https://github.com/unsigned-gg/dgr) — Real-time terminal graph renderer: renders autonomous swarm execution DAGs with animated state transitions.
 - [herdr](https://github.com/unsigned-gg/herdr) — Autonomous agent session runtime, process coordination, and streaming TTY multiplexer.
